@@ -1,0 +1,73 @@
+{
+  "name": "dsh-progress-notifications",
+  "version": "2.0.0",
+  "description": "Windows progress notifications for DeepSeek Harness: approval, question/plan-review, and completed-turn sounds with strong reminders, quiet hours, and a notification center.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Glass-jar-Cc",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "notifications",
+    "progress",
+    "windows",
+    "sound"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Glass-jar-Cc/dsh-progress-notifications.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Glass-jar-Cc/dsh-progress-notifications/issues"
+  },
+  "homepage": "https://github.com/Glass-jar-Cc/dsh-progress-notifications#readme",
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.20.0"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none test/client.test.mjs && node --test --test-isolation=none test/host.test.mjs && node --test --test-isolation=none test/worker-smoke.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "playback-worker.ps1",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "test",
+    "icon.svg",
+    "assets/*",
+    "screenshots.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-session-status",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

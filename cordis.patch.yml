@@ -1,0 +1,3 @@
+- insert:
+    - id: approval-sound
+      name: dsh-progress-notifications

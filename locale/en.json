@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Progress notifications",
+    "description": "Uses Windows built-in sounds. Client-reported user-facing approvals, questions or plan reviews are deduplicated across windows by the Host; same-kind events within 350 ms are grouped, pending actions outrank completion, with master and per-sound switches, per-sound strong reminders and durations, quiet hours, background-only play, a searchable sound picker, and a notification center with workspace filters, recent-activity ordering, read actions, and a sidebar badge."
+  }
+}

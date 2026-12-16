@@ -1,0 +1,16 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M8.4 13.6H12.1L18.3 8.1C19.2 7.3 20.5 7.9 20.5 9.1V26.9C20.5 28.1 19.2 28.7 18.3 27.9L12.1 22.4H8.4C7.3 22.4 6.6 21.7 6.6 20.6V15.4C6.6 14.3 7.3 13.6 8.4 13.6Z" fill="url(#volume-speaker)"/>
+  <path d="M22.6 14.6A4.5 4.5 0 0 1 22.6 21.4" stroke="url(#volume-waves)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M25.4 11.8A7 7 0 0 1 25.4 24.2" stroke="url(#volume-waves)" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="30.2" cy="7.4" r="2.5" fill="#FFB84D"/>
+  <defs>
+    <linearGradient id="volume-speaker" x1="7" y1="10" x2="20" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+    <linearGradient id="volume-waves" x1="22.6" y1="12" x2="29.2" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+</svg>
